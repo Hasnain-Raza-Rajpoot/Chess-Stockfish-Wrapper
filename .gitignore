@@ -1,0 +1,5 @@
+chess.cpp
+/stockfish
+*.zip
+*.exe
+/.vscode
